@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кейсы — Mercer Advisory</title>
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" aria-label="Northstar Consulting"><img src="../assets/logo.svg" alt="Northstar Consulting" width="154" height="36" decoding="async"></a>
+      <nav class="site-nav__menu" aria-label="Главное меню">
+        <a href="index.html" class="site-nav__link">Главная</a>
+        <a href="about.html" class="site-nav__link">О нас</a>
+        <a href="services.html" class="site-nav__link">Услуги</a>
+        <a href="case-studies.html" class="site-nav__link is-active">Кейсы</a>
+        <a href="blog.html" class="site-nav__link">Инсайты</a>
+        <a href="contact.html" class="site-nav__link">Контакты</a>
+        <a href="contact.html" class="btn btn--primary site-nav__cta"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Консультация</a>
+        <div class="site-nav__lang" aria-label="Язык">
+          <a href="../en/case-studies.html">EN</a>
+          <span class="site-nav__lang-sep" aria-hidden="true"></span>
+          <a href="case-studies.html" class="is-active" aria-current="page">RU</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--compact page-hero--solid">
+      <div class="container">
+        <span class="eyebrow">Кейсы</span>
+        <h1>Подтверждённые результаты в B2B</h1>
+        <p class="lead">Подробные разборы: задача → стратегия → исполнение → измеримый эффект.</p>
+        <div class="btn-group page-hero__cta">
+          <a href="contact.html" class="btn btn--white"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Записаться на консультацию</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Tilda: filter as button group — no JS required for static build -->
+        <div class="filter-bar" role="tablist" aria-label="Фильтр по отрасли">
+          <button type="button" class="filter-btn is-active">Все</button>
+          <button type="button" class="filter-btn">SaaS</button>
+          <button type="button" class="filter-btn">Технологии</button>
+          <button type="button" class="filter-btn">Промышленность</button>
+          <button type="button" class="filter-btn">Финтех</button>
+          <button type="button" class="filter-btn">Нефтегаз</button>
+          <button type="button" class="filter-btn">Energy</button>
+          <button type="button" class="filter-btn">Машиностроение</button>
+        </div>
+
+        <div class="cases-grid">
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--saas"><img src="../assets/images/case-saas.jpg" alt="Команда SaaS обсуждает product-led growth" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">SaaS</span></div>
+            <h3>Перезапуск enterprise‑пайплайна</h3>
+            <p class="card__text"><strong>Задача:</strong> Плоский рост SQL при росте бюджета на 40%.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+62%</div><div class="stat-label">SQL</div></div>
+              <div><div class="stat-number">3.1×</div><div class="stat-label">ROI</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image"><img src="../assets/images/case-manufacturing.jpg" alt="" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Промышленность</span></div>
+            <h3>Репозиционирование в промышленной автоматизации</h3>
+            <p class="card__text"><strong>Задача:</strong> Commodity‑бренд; средний цикл сделки 9 месяцев.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+38%</div><div class="stat-label">Доля побед</div></div>
+              <div><div class="stat-number">−24%</div><div class="stat-label">Цикл сделки</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--fintech"><img src="../assets/images/case-fintech.jpg" alt="Цифровая банковская платформа" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Fintech</span></div>
+            <h3>Плейбук выхода на рынок ЕС</h3>
+            <p class="card__text"><strong>Задача:</strong> Нулевая узнаваемость в регулируемых рынках DACH.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">€4.2M</div><div class="stat-label">Пайплайн</div></div>
+              <div><div class="stat-number">18</div><div class="stat-label">Логотипы</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--oil"><img src="../assets/images/case-oil.jpg" alt="Нефтеперерабатывающий завод" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Нефтегаз</span></div>
+            <h3>Позиционирование бренда для оператора НПЗ</h3>
+            <p class="card__text"><strong>Задача:</strong> Commodity‑восприятие; слабая дифференциация от интегрированных мажоров.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+44%</div><div class="stat-label">Квалифицированные RFP</div></div>
+              <div><div class="stat-number">2.2×</div><div class="stat-label">Пайплайн</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--energy"><img src="../assets/images/case-energy.jpg" alt="Теплоэлектростанция с градирнями" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Энергетика</span></div>
+            <h3>Выход на рынок поставщика энергооборудования</h3>
+            <p class="card__text"><strong>Задача:</strong> Низкая видимость у сетевых компаний; слабое value proposition vs OEM.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">2.4×</div><div class="stat-label">Входящие демо</div></div>
+              <div><div class="stat-number">+44%</div><div class="stat-label">ACV</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--mechanical"><img src="../assets/images/case-mechanical-engineering.jpg" alt="Цех машиностроительного завода" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Машиностроение</span></div>
+            <h3>Лидогенерация для precision OEM‑поставщика</h3>
+            <p class="card__text"><strong>Задача:</strong> Сложный продукт; низкая digital‑видимость у инженерных ЛПР.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+56%</div><div class="stat-label">Объём MQL</div></div>
+              <div><div class="stat-number">−19%</div><div class="stat-label">Цикл сделки</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image"><img src="../assets/images/case-services.jpg" alt="" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Проф. услуги</span></div>
+            <h3>GTM на основе экспертного контента</h3>
+            <p class="card__text"><strong>Задача:</strong> Зависимость от партнёров; слабая digital‑экспертиза.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+73%</div><div class="stat-label">Органические лиды</div></div>
+              <div><div class="stat-number">12</div><div class="stat-label">Выступления</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">Смотреть кейс →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div><h2>Обсудить похожую задачу</h2><p>Конфиденциальная консультация — NDA по запросу.</p></div>
+        <a href="contact.html" class="btn btn--white"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Записаться на консультацию</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="site-footer__bottom" style="border:none;padding:0"><span>© 2026 Mercer Advisory</span></div></div>
+  </footer>
+</body>
+</html>

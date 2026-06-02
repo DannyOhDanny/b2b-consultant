@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies — Mercer Advisory</title>
+  <link rel="stylesheet" href="../css/design-system.css">
+  <link rel="stylesheet" href="../css/layout.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="index.html" class="site-nav__logo" aria-label="Northstar Consulting"><img src="../assets/logo.svg" alt="Northstar Consulting" width="154" height="36" decoding="async"></a>
+      <nav class="site-nav__menu">
+        <a href="index.html" class="site-nav__link">Home</a>
+        <a href="about.html" class="site-nav__link">About</a>
+        <a href="services.html" class="site-nav__link">Services</a>
+        <a href="case-studies.html" class="site-nav__link is-active">Case Studies</a>
+        <a href="blog.html" class="site-nav__link">Insights</a>
+        <a href="contact.html" class="site-nav__link">Contact</a>
+        <a href="contact.html" class="btn btn--primary site-nav__cta"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Book Consultation</a>
+        <div class="site-nav__lang" aria-label="Language">
+          <a href="case-studies.html" class="is-active" aria-current="page">EN</a>
+          <span class="site-nav__lang-sep" aria-hidden="true"></span>
+          <a href="../ru/case-studies.html">RU</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--compact page-hero--solid">
+      <div class="container">
+        <span class="eyebrow">Case Studies</span>
+        <h1>Proven outcomes across B2B sectors</h1>
+        <p class="lead">Detailed accounts of strategy, execution, and measurable business impact.</p>
+        <div class="btn-group page-hero__cta">
+          <a href="contact.html" class="btn btn--white"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Book Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Tilda: filter as button group — no JS required for static build -->
+        <div class="filter-bar" role="tablist" aria-label="Filter by industry">
+          <button type="button" class="filter-btn is-active">All</button>
+          <button type="button" class="filter-btn">SaaS</button>
+          <button type="button" class="filter-btn">Technology</button>
+          <button type="button" class="filter-btn">Manufacturing</button>
+          <button type="button" class="filter-btn">Fintech</button>
+          <button type="button" class="filter-btn">Oil Industry</button>
+          <button type="button" class="filter-btn">Energy</button>
+          <button type="button" class="filter-btn">Mechanical Engineering</button>
+        </div>
+
+        <div class="cases-grid">
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--saas"><img src="../assets/images/case-saas.jpg" alt="SaaS software team collaborating on product-led growth strategy" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">SaaS</span></div>
+            <h3>Enterprise pipeline rebuild</h3>
+            <p class="card__text"><strong>Challenge:</strong> Flat SQL growth despite 40% budget increase.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+62%</div><div class="stat-label">SQLs</div></div>
+              <div><div class="stat-number">3.1×</div><div class="stat-label">ROI</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image"><img src="../assets/images/case-manufacturing.jpg" alt="" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Manufacturing</span></div>
+            <h3>Industrial automation repositioning</h3>
+            <p class="card__text"><strong>Challenge:</strong> Commoditized brand; 9-month average sales cycle.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+38%</div><div class="stat-label">Win rate</div></div>
+              <div><div class="stat-number">−24%</div><div class="stat-label">Cycle time</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--fintech"><img src="../assets/images/case-fintech.jpg" alt="Banking and financial services digital platform" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Fintech</span></div>
+            <h3>EU market entry playbook</h3>
+            <p class="card__text"><strong>Challenge:</strong> Zero brand awareness in regulated DACH markets.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">€4.2M</div><div class="stat-label">Pipeline</div></div>
+              <div><div class="stat-number">18</div><div class="stat-label">Logos</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--oil"><img src="../assets/images/case-oil.jpg" alt="Petroleum refinery and oil processing plant" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Oil Industry</span></div>
+            <h3>Brand positioning for petroleum refining operator</h3>
+            <p class="card__text"><strong>Challenge:</strong> Commodity perception; weak differentiation vs integrated majors.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+44%</div><div class="stat-label">Qualified RFPs</div></div>
+              <div><div class="stat-number">2.2×</div><div class="stat-label">Pipeline</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--energy"><img src="../assets/images/case-energy.jpg" alt="Thermal power plant with cooling towers and generation units" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Energy</span></div>
+            <h3>Market entry for power generation supplier</h3>
+            <p class="card__text"><strong>Challenge:</strong> Low visibility with utility buyers; unclear value proposition vs established OEMs.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">2.4×</div><div class="stat-label">Inbound demos</div></div>
+              <div><div class="stat-number">+44%</div><div class="stat-label">ACV</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image case-card__image--mechanical"><img src="../assets/images/case-mechanical-engineering.jpg" alt="Mechanical engineering factory floor with CNC and assembly lines" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Mechanical Engineering</span></div>
+            <h3>Demand generation for precision OEM supplier</h3>
+            <p class="card__text"><strong>Challenge:</strong> Technical product complexity; low digital visibility with engineering buyers.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+56%</div><div class="stat-label">MQL volume</div></div>
+              <div><div class="stat-number">−19%</div><div class="stat-label">Sales cycle</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+          <article class="card case-card">
+            <div class="case-card__image"><img src="../assets/images/case-services.jpg" alt="" width="800" height="450" loading="lazy"></div>
+            <div class="case-card__meta"><span class="tag">Professional Services</span></div>
+            <h3>Thought leadership GTM</h3>
+            <p class="card__text"><strong>Challenge:</strong> Partner-dependent revenue; weak digital authority.</p>
+            <div class="case-card__result">
+              <div><div class="stat-number">+73%</div><div class="stat-label">Organic leads</div></div>
+              <div><div class="stat-number">12</div><div class="stat-label">Speaking slots</div></div>
+            </div>
+            <a href="case-study-detail.html" class="service-card__arrow mt-24" style="display:inline-block">View full case →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div><h2>Discuss a similar challenge</h2><p>Confidential consultation — NDA available on request.</p></div>
+        <a href="contact.html" class="btn btn--white"><span class="btn__icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span> Book Consultation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="site-footer__bottom" style="border:none;padding:0"><span>© 2026 Mercer Advisory</span></div></div>
+  </footer>
+</body>
+</html>
